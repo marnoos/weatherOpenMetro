@@ -1,0 +1,27 @@
+body {
+  background: #f4f6f9;
+}
+
+.weather-card {
+  border-radius: 15px;
+}
+
+.weather-value {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.weather-label {
+  color: #6c757d;
+}
+
+.header-card {
+  border-radius: 15px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #6c757d;
+}
